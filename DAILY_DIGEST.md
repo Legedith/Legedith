@@ -1,6 +1,6 @@
 # Robot Psychology Radar
 
-Updated 01 December 2026, 19:56 UTC from 16 working sources.
+Updated 03 December 2026, 01:05 UTC from 16 working sources.
 
 24 high-relevance items across 6 sources. Auto-collected metadata; inclusion is not endorsement.
 
@@ -8,7 +8,7 @@ Updated 01 December 2026, 19:56 UTC from 16 working sources.
 
 ### [Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces](https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor)
 
-**IEEE Spectrum Robotics** · 20 Nov · relevance 17.3
+**IEEE Spectrum Robotics** · 20 Nov · relevance 17.0
 
 Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Drones navigating cluttered spaces…
 
@@ -18,23 +18,17 @@ Video Friday is your weekly selection of awesome robotics videos, collected by y
 
 The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other…
 
-### [ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions](https://arxiv.org/abs/2611.41794v1)
+### [How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation](https://arxiv.org/abs/2612.02116v1)
 
-**arXiv — Robotics** · 30 Nov · relevance 14.1
+**arXiv — Robotics** · 01 Dec · relevance 12.6
 
-Generative models have emerged as a powerful paradigm for data-driven robotic planning. Existing flow-matching planners typically rely on multi-step sampling and lack principled mechanisms for enforcing safety constraints at test time. Bridging these limitations is essential for real-world deployment, where planners must support both fast generation and…
+Existing mobile manipulation benchmarks primarily evaluate terminal-state success, largely overlooking how robots execute tasks to meet user preferences. In household settings, user preferences govern intermediate decisions such as object selection, action ordering, efficiency, and safety. We introduce Preference-Aligned Mobile Manipulation (PAMM), a task…
 
-### [RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation](https://arxiv.org/abs/2611.41507v1)
+### [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893v1)
 
-**arXiv — Robotics** · 30 Nov · relevance 14.1
+**arXiv — Robotics** · 01 Dec · relevance 12.3
 
-Despite considerable advances in robotics and foundation models, there is still limited understanding of what data, representations, and architectures are necessary for general-purpose humanoid intelligence. Addressing this challenge requires studying humanoids as autonomous systems operating in realistic settings, rather than merely as collections of…
-
-### [RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement](https://arxiv.org/abs/2611.41908v1)
-
-**arXiv — Robotics** · 30 Nov · relevance 13.5
-
-Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion,…
+We present KnowinAgent-for-RoboDojo (KARD), an embodied-agent harness for bimanual manipulation built around a fixed vision-language model (VLM) without demonstrations or weight updates. A coding agent controls both arms through short Python programs with immediate outcome checks, delegating fine contact alignment to a local agent under explicit step and…
 
 ### [Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?](https://spectrum.ieee.org/agentic-robotics)
 
@@ -44,49 +38,23 @@ Robotics companies are investing heavily in the belief that data will solve the 
 
 ### [How DARPA Challenged Teams to Bring Robots Into Disaster Triage](https://spectrum.ieee.org/darpa-triage-challenge-final-robots)
 
-**IEEE Spectrum Robotics** · 25 Nov · relevance 11.9
+**IEEE Spectrum Robotics** · 25 Nov · relevance 11.6
 
 On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a military base. At stake? US $2.5 million in prize money.…
 
-## Safety
-
-### [Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer](https://arxiv.org/abs/2611.41870v1)
-
-**arXiv — AI, language and HCI** · 30 Nov · relevance 18.7
-
-Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 directed pairs),…
-
-### [Guardian Agents](https://www.s-anand.net/blog/guardian-agents)
-
-**S Anand** · 14 Nov · relevance 15.3
-
-A journalist at Analytics India Magazine (AIM) asked questions about Guardian Agents. I heard of these for the first time, so I did some research with Claude and ChatGPT, but finally put in what I believe are my current points of view. Q1. What will Guardians become? How do you see Guardian Agents evolving as a security and monitoring layer for enterprise…
-
-### [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast)
-
-**Simon Willison — LLMs** · 29 Nov · relevance 13.2
-
-Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.…
-
-### [External sandboxes for coding agents](https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents)
-
-**Simon Willison — LLMs** · 17 Nov · relevance 13.1
-
-External sandboxes for coding agents I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine. I worked on this project with Prime Radiant , the AI research lab behind…
-
-### [Things I Learned - 22 Nov 2026](https://www.s-anand.net/blog/things-i-learned-22-nov-2026)
-
-**S Anand** · 22 Nov · relevance 11.5
-
-This week, I learned: Never conduct a synchronous (face-to-face or video) training if audience attendance is compulsory - e.g. colleges, offices. It’s depressing to watch bored faces. Prefer curriculum design / offline exercises. Conversely, ensure only interested people attend if it’s face-to-face, at least if you’re looking for energy. Agent Client…
-
-### [28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?](https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security)
-
-**IEEE Spectrum Robotics** · 16 Nov · relevance 10.9
-
-This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA, and Meta, among others. Based on initial validation, all 28 findings are…
-
 ## Evaluation
+
+### [AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection](https://arxiv.org/abs/2612.02318v1)
+
+**arXiv — AI, language and HCI** · 01 Dec · relevance 20.1
+
+Pre-inference defenses provide a lightweight and model-agnostic approach to mitigating prompt injection attacks in Large Language Model (LLM) applications. However, their practical reliability depends not only on detecting adversarial inputs, but also on preserving legitimate requests across heterogeneous data distributions. This paper investigates this…
+
+### [Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2)
+
+**Berkeley AI Research** · 02 Dec · relevance 17.7
+
+We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu…
 
 ### [Things I Learned - 08 Nov 2026](https://www.s-anand.net/blog/things-i-learned-08-nov-2026)
 
@@ -94,69 +62,103 @@ This article is brought to you by VicOne . VicOne identified an initial set of 2
 
 This week, I learned: Facemorph.me implements face morphing via StyleGAN2 (among the best face morphing implementations I’ve seen) and exposes it via a free public site #ForNow. My reading from The Sequoia of Tomorrow : Money’s in the Bay Area . People, move there. Money’s in a few big winners . Maybe they can find them easy and don’t need to scout?…
 
-### [Priced, not passed: what accounting agents actually lose in a SPED-native audit environment](https://arxiv.org/abs/2611.41804v1)
-
-**arXiv — AI, language and HCI** · 30 Nov · relevance 15.5
-
-Agent evaluations usually score tasks as passed or failed, while economic errors are priced asymmetrically in currency. malha generates a synthetic Brazilian company's complete fiscal year---NF-e XMLs, double-entry journal, trial balances, rendered scanned source documents, and statutory ECD and EFD-Contribuições filings---injects defects from a frozen…
-
-### [Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support](https://arxiv.org/abs/2611.41691v1)
-
-**arXiv — AI, language and HCI** · 30 Nov · relevance 14.9
-
-Large language model (LLM) agents that call external tools are increasingly proposed for manufacturing decision support, yet little is known about how reliably they orchestrate an existing monitoring pipeline, how they fail, and what they cost. We present a process-agnostic evaluation harness that wraps a fixed monitoring model in a tool interface and…
-
 ### [Things I Learned - 29 Nov 2026](https://www.s-anand.net/blog/things-i-learned-29-nov-2026)
 
-**S Anand** · 29 Nov · relevance 13.5
+**S Anand** · 29 Nov · relevance 13.2
 
 This week, I learned: When a teenager’s face is blank in the face of wonder, it’s not that they’re not surprised or amazed. It’s usually social / emotional armor (common for that age), plus higher thresholds thanks to high-stumulus media. Payment systems like UPI (in India), PayNow (in Singapore), etc. are useful ways of finding the names of people who…
 
-### [Public trust in generative artificial intelligence in China: A mixed-methods scale development and validation study](https://arxiv.org/abs/2611.41574v1)
+### [LiRA-Bench: Fine-Grained Evaluation of Lighting Robustness and Augmentation for Robotic Manipulation](https://arxiv.org/abs/2612.02179v1)
 
-**arXiv — AI, language and HCI** · 30 Nov · relevance 13.3
+**arXiv — Robotics** · 01 Dec · relevance 12.5
 
-Public engagement with generative artificial intelligence (GenAI) combines widespread adoption with cautious evaluation, yet existing measures differ in what they conceptualize as trust. This study develops and evaluates a measure of public trust in GenAI in China and situates individual trust judgments within broader public discourse. Using a multistage…
+Existing robotic manipulation benchmarks typically treat illumination as a coarse distribution shift, obscuring factor-specific failures and the targeted benefits of training-time lighting augmentation. We introduce LiRA-Bench, a fine-grained benchmark for illumination robustness in robotic manipulation. It covers 7 tasks, 31 single-factor appearance…
 
 ## Systems
 
-### [Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models](https://arxiv.org/abs/2611.41603v1)
+### [OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://arxiv.org/abs/2612.02432v1)
 
-**arXiv — Robotics** · 30 Nov · relevance 15.7
+**arXiv — AI, language and HCI** · 01 Dec · relevance 15.4
 
-Vision-language-action (VLA) models carry a multi-billion-parameter language backbone onto the robot, where scarce, costly on-board memory limits deployment. Quantizing the backbone to 2-bit weights and 4-bit activations (W2A4) attacks this footprint but breaks closed-loop control: on LIBERO, the strongest W2A4-adapted post-training baseline reaches 36.50%…
+Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open…
 
-### [FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning](https://arxiv.org/abs/2611.41732v1)
+### [Tabular Selective Attention](https://arxiv.org/abs/2612.02222v1)
 
-**arXiv — AI, language and HCI** · 30 Nov · relevance 14.5
+**arXiv — AI, language and HCI** · 01 Dec · relevance 14.8
 
-Personalized federated fine-tuning of large language models calls for adaptation to heterogeneous client tasks together with reliable uncertainty estimates under limited local data. Existing personalized federated low-rank adaptation (LoRA) methods expose only a single level of cross-client locality, average the LoRA factors $A$ and $B$ identically despite…
+Tabular foundation models (TFMs) predict each test row by attending over a context of labelled training rows, so a prediction is only as good as the set of rows attention averages over. While these models perform well in low-data regimes, current state-of-the-art models employ context curation to generalize over larger datasets. Existing curation methods…
 
-### [A 7-DOF PAM-Driven Anthropomorphic Arm with Load-Adaptive, History-Aware Neural Control](https://arxiv.org/abs/2611.41472v1)
+### [A PAC Theory of Post-Training: Feasibility, Compounding, and Internalization](https://arxiv.org/abs/2612.02327v1)
 
-**arXiv — Robotics** · 30 Nov · relevance 13.3
+**arXiv — AI, language and HCI** · 01 Dec · relevance 12.7
 
-Pneumatic artificial muscle (PAM)-driven manipulators combine rigid-link kinematics with compliant soft actuation, but control is difficult because elongation depends on load, motion history, specimen variation, and long-term drift. We present a 7-DOF anthropomorphic pneumatic arm reproducing the shoulder--elbow--wrist chain and DANC, a Dual-Channel…
+Large language models are improved after pretraining by reinforcement learning against verifiable rewards and by iterated distillation of their own reasoning traces. Whether this post-training creates capability or only sharpens what the base model already contains is debated almost entirely through empirics. Here we give the missing learning-theoretic…
 
-### [RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation](https://arxiv.org/abs/2611.41658v1)
+### [Characterizing Latent Reasoning Dynamics in LLMs](https://arxiv.org/abs/2612.02425v1)
 
-**arXiv — Robotics** · 30 Nov · relevance 13.2
+**arXiv — AI, language and HCI** · 01 Dec · relevance 12.4
 
-Humanoid robots promise versatile deployment across domestic and industrial settings by unifying legged mobility with bimanual dexterity. While pretrained vision-language-action (VLA) models, world action models (WAMs), and agentic policies provide broad visuomotor priors, their performance degrades sharply under real-world distribution shifts. Yet…
+Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational dynamics underlying an off-the-shelf, token-based model's reasoning have not…
+
+### [CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts](https://arxiv.org/abs/2612.01901v1)
+
+**arXiv — Robotics** · 01 Dec · relevance 11.3
+
+This paper investigates whether diverse task contexts derived from robot executions can support human-demonstration-conditioned control without additional human--robot paired supervision. To this end, we introduce CueBridge-WAM, a world--action model trained on six robot-derived context types. A reusable pipeline builds RoboCue from existing robot…
+
+## Safety
+
+### [Guardian Agents](https://www.s-anand.net/blog/guardian-agents)
+
+**S Anand** · 14 Nov · relevance 15.3
+
+A journalist at Analytics India Magazine (AIM) asked questions about Guardian Agents. I heard of these for the first time, so I did some research with Claude and ChatGPT, but finally put in what I believe are my current points of view. Q1. What will Guardians become? How do you see Guardian Agents evolving as a security and monitoring layer for enterprise…
+
+### [Lenny's Podcast: Coding is solved—now what do we do?](https://simonwillison.net/2026/Nov/29/lennys-podcast)
+
+**Simon Willison — LLMs** · 29 Nov · relevance 12.9
+
+I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need…
+
+### [External sandboxes for coding agents](https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents)
+
+**Simon Willison — LLMs** · 17 Nov · relevance 12.8
+
+External sandboxes for coding agents I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine. I worked on this project with Prime Radiant , the AI research lab behind…
+
+### [Things I Learned - 22 Nov 2026](https://www.s-anand.net/blog/things-i-learned-22-nov-2026)
+
+**S Anand** · 22 Nov · relevance 11.2
+
+This week, I learned: Never conduct a synchronous (face-to-face or video) training if audience attendance is compulsory - e.g. colleges, offices. It’s depressing to watch bored faces. Prefer curriculum design / offline exercises. Conversely, ensure only interested people attend if it’s face-to-face, at least if you’re looking for energy. Agent Client…
 
 ## Machine Behaviour
 
-### [In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models](https://arxiv.org/abs/2611.41836v1)
+### [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](https://arxiv.org/abs/2612.02385v1)
 
-**arXiv — AI, language and HCI** · 30 Nov · relevance 13.7
+**arXiv — Robotics** · 01 Dec · relevance 14.7
 
-As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering the emergent behaviour of AI and human-AI collectives, but…
+Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behaviors from large-scale expert demonstrations and few-shot fine-tuning. However, little is studied about how effectively the general population can control and teach novel skills to robots using these general-purpose VLA models. We…
+
+### [Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent](https://arxiv.org/abs/2612.02376v1)
+
+**arXiv — AI, language and HCI** · 01 Dec · relevance 14.4
+
+Recent advances in AI have enabled a new class of self-evolving agents capable of taking in multimodal inputs and feedback for continuous self-adaptation. However, studies have shown that they do not always evolve as intended, resulting in a deterioration of agent's trustworthiness, which is called misevolution. To date, there is no successful method that…
 
 ### [Things I Learned - 15 Nov 2026](https://www.s-anand.net/blog/things-i-learned-15-nov-2026)
 
 **S Anand** · 15 Nov · relevance 12.1
 
 This week, I learned: I think Indigo serves Girnar Masala Chai, which I quite liked! ChatGPT LLMs found an archeological site ! Unfortunately, it had already been discovered in 2025, so it wasn’t a totally new one, but close. Link lets agents control your wallet . npx @stripe/link-cli@latest . Not available in Singapore yet #ForNow. I expect banks,…
+
+## Agents
+
+### [Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches](https://arxiv.org/abs/2612.01746v1)
+
+**arXiv — Robotics** · 01 Dec · relevance 12.1
+
+Large language models (LLMs) have given rise to digital agents that plan, call tools and reflect on their own outputs. A growing number of robot frameworks transfer this pattern to long-horizon physical tasks, using a foundation model that repeatedly decides which skill, tool or subgoal to execute next while lower-level policies or traditional controllers…
 
 <details>
 <summary>Sources unavailable during this run</summary>
