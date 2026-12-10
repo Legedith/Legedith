@@ -1,6 +1,6 @@
 # Robot Psychology Radar
 
-Updated 09 December 2026, 15:33 UTC from 17 working sources.
+Updated 10 December 2026, 17:19 UTC from 17 working sources.
 
 24 high-relevance items across 6 sources. Auto-collected metadata; inclusion is not endorsement.
 
@@ -8,61 +8,37 @@ Updated 09 December 2026, 15:33 UTC from 17 working sources.
 
 ### [Fantastic ML Discoveries and Where to Find Them](https://bair.berkeley.edu/blog/2026/12/05/fantasticml)
 
-**Berkeley AI Research** · 05 Dec · relevance 16.5
+**Berkeley AI Research** · 05 Dec · relevance 16.2
 
 Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI…
 
 ### [Delete the Paper, Beat the Authors: Introducing FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/03/fcs2)
 
-**Berkeley AI Research** · 03 Dec · relevance 16.3
+**Berkeley AI Research** · 03 Dec · relevance 16.0
 
 FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better…
 
-### [VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment](https://arxiv.org/abs/2612.12930v1)
+### [CARLAcoustics: An Open-Source, Modular Approach to Dynamic Acoustic Generation for the CARLA Simulator](https://arxiv.org/abs/2612.14923v1)
 
-**arXiv — Robotics** · 08 Dec · relevance 14.2
+**arXiv — Robotics** · 09 Dec · relevance 15.1
 
-Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization. In contrast, low-cost GNSS introduces meter-level 3-DoF pose offsets with high variance, yielding misaligned local maps that can degrade downstream planning and control. Prior visual…
+Driving simulators model visual rendering and dynamics in detail, yet vehicle and traffic acoustics remain largely absent. Because Car Learning to Act (CARLA) lacks native audio, researchers must run silent simulations or maintain custom engine forks. We present CARLAcoustics, a modular client-side framework that adds dynamic vehicle and environmental…
 
-### [PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding](https://arxiv.org/abs/2612.13404v1)
+### [Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](https://arxiv.org/abs/2612.15336v1)
 
-**arXiv — Robotics** · 08 Dec · relevance 13.9
+**arXiv — AI, language and HCI** · 09 Dec · relevance 14.8
 
-Reliable real-world benchmarking of vision-language-action (VLA) policies requires not only standardized task scenes, but also reproducible physical transitions and validated process assessment. We present PrototypeBench (PBench), a manipulation benchmarking platform integrating modular 3D-printed task fixtures, an automated tray-based scene-switching…
+Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the…
 
-### [nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for Maternal and Perinatal Health Prediction](https://arxiv.org/abs/2612.13471v1)
+### [Atosek: Visual-Inertial Tracking of Anonymous LED Constellations with Sub-Centimeter Accuracy](https://arxiv.org/abs/2612.15245v1)
 
-**arXiv — AI, language and HCI** · 08 Dec · relevance 13.3
+**arXiv — Robotics** · 09 Dec · relevance 12.5
 
-Maternal and perinatal prediction in low-resource settings often has few labeled records to learn from and limited compute to deploy on. We present nanoMaternalPFN, a family of lightweight tabular foundation models with three configurations of 357K, 830K and 2.75M parameters, pretrained on synthetic tasks and predicting from labeled context records with…
-
-### [Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts](https://arxiv.org/abs/2612.13629v1)
-
-**arXiv — AI, language and HCI** · 08 Dec · relevance 13.1
-
-Interactive decision-support systems in safety-critical domains such as Emergency Department (ED) triage are usually evaluated through aggregate throughput metrics. In this paper, we formulate a general computational interaction model for auditing interactive scheduling artifacts as an asymmetric triadic Active Inference system. We couple a Designer…
-
-### [Learning to Act from Unified Visual Experience](https://arxiv.org/abs/2612.13253v1)
-
-**arXiv — Robotics** · 08 Dec · relevance 12.6
-
-While natural language provides a compact interface for task specification, it depends on aligned text annotations and leaves scene-specific geometry and interaction dynamics implicit. Visual inputs, by contrast, naturally capture these cues across execution histories, demonstrations, and future frames; yet existing methods often restrict visual context to…
-
-### [EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries](https://arxiv.org/abs/2612.13341v1)
-
-**arXiv — AI, language and HCI** · 08 Dec · relevance 12.2
-
-Skill libraries let web question-answering agents reuse routing, retrieval, and answer behavior, but an accepted edit becomes shared state, risking historical regression and cross-skill interference. We therefore formulate persistent skill evolution as failure-to-change control: a failure may trigger a change proposal but cannot authorize admission. We…
-
-### [The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated](https://arxiv.org/abs/2612.13623v1)
-
-**arXiv — AI, language and HCI** · 08 Dec · relevance 12.1
-
-Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly present scores as a property of the text. As Perspective…
+Sub-centimeter device tracking enables precise spatial input for extended reality (XR), robotics, and other applications. Tracking constellations of active LEDs with head-mounted cameras offers a low-cost solution, but establishing correspondences between anonymous LED observations remains challenging under occlusion, motion blur, and bright distractors.…
 
 ### [Things I Learned - 29 Nov 2026](https://www.s-anand.net/blog/things-i-learned-29-nov-2026)
 
-**S Anand** · 29 Nov · relevance 11.5
+**S Anand** · 29 Nov · relevance 11.2
 
 This week, I learned: When a teenager’s face is blank in the face of wonder, it’s not that they’re not surprised or amazed. It’s usually social / emotional armor (common for that age), plus higher thresholds thanks to high-stumulus media. Payment systems like UPI (in India), PayNow (in Singapore), etc. are useful ways of finding the names of people who…
 
@@ -74,23 +50,55 @@ This week, I learned: When a teenager’s face is blank in the face of wonder, i
 
 Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Drones navigating cluttered spaces…
 
-### [Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience](https://arxiv.org/abs/2612.13513v1)
+### [AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots](https://arxiv.org/abs/2612.15111v1)
 
-**arXiv — Robotics** · 08 Dec · relevance 13.0
+**arXiv — Robotics** · 09 Dec · relevance 14.1
 
-Behavioral foundation models (BFMs) learn general-purpose policies and successor features from reward-free offline data, enabling agents to retrieve a policy for a given reward function without additional learning or planning. However, this policy can fail when test-time dynamics differ from those seen during pretraining. Memory-based approaches address…
+Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation. Integrating such models into learning environments, however, demands expertise in both computational physics and robotics. AGX Cave is a framework that connects physics-based simulation with configurable…
+
+### [LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze](https://arxiv.org/abs/2612.15247v1)
+
+**arXiv — Robotics** · 09 Dec · relevance 12.6
+
+Humanoid navigation on rough terrain often uses perception, planning, and locomotion modules with fixed interfaces, or multi-stage teacher-student training. We present LoNG, which learns locomotion, navigation, and gaze in one policy and one training stage, without human motion references, a teacher policy, or pretrained modules. Learning them at once is…
+
+### [Contact Mechanics of Highly Deformable and Dynamic Robots via Strain-Based Modeling](https://arxiv.org/abs/2612.15202v1)
+
+**arXiv — Robotics** · 09 Dec · relevance 12.4
+
+Safe and adaptive physical interaction is one of the defining principles of soft robotics. These interactions often involve fast, highly dynamic motions with large deformations. While contact mechanics has matured for rigid-body dynamics, simulating such interactions accurately and efficiently for highly deformable and dynamic robots remains an open…
 
 ### [Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot)
 
-**IEEE Spectrum Robotics** · 04 Dec · relevance 12.3
+**IEEE Spectrum Robotics** · 04 Dec · relevance 12.0
 
 Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a…
 
 ### [The Ups and Downs of Robot Sounds](https://spectrum.ieee.org/robot-sounds)
 
-**IEEE Spectrum Robotics** · 05 Dec · relevance 12.2
+**IEEE Spectrum Robotics** · 05 Dec · relevance 11.9
 
 Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and…
+
+## Agents
+
+### [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](https://arxiv.org/abs/2612.15307v1)
+
+**arXiv — AI, language and HCI** · 09 Dec · relevance 14.6
+
+Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state. We introduce WorldScape 3.0, a reality-grounded agentic world modeling framework built upon an executable, versioned, and…
+
+### [Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory](https://arxiv.org/abs/2612.15265v1)
+
+**arXiv — AI, language and HCI** · 09 Dec · relevance 13.3
+
+Planning red-team operations requires choosing actions from incomplete and changing observations. We present SPELL, an agentic software system for supporting authorized cyber assessments, and study its planning and operational-memory subsystem. A Colored Petri Net plan-space graph declares capability requirements and possible outcomes; a schema-driven…
+
+### [Things I Learned - 06 Dec 2026](https://www.s-anand.net/blog/things-i-learned-06-dec-2026)
+
+**S Anand** · 06 Dec · relevance 12.4
+
+This week, I learned: What’s hard is valuable. But that keeps changing over time. Food: Finding it -> growing it -> distributing it -> refusing it. My advice: don’t waste food -> don’t waste appetite. Code: Writing it -> running it -> deploying it -> knowing what to code. My advice: plan carefully -> prototype rapidly. Books: Copying it -> publishing it ->…
 
 ## Safety
 
@@ -108,45 +116,17 @@ External sandboxes for coding agents I've been exploring new ways to sandbox cod
 
 ### [Lenny's Podcast: Coding is solved—now what do we do?](https://simonwillison.net/2026/Nov/29/lennys-podcast)
 
-**Simon Willison — LLMs** · 29 Nov · relevance 11.3
+**Simon Willison — LLMs** · 29 Nov · relevance 11.0
 
 I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need…
 
-## Systems
-
-### [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026)
-
-**Berkeley AI Research** · 04 Dec · relevance 29.4
-
-The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full…
-
-### [PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience](https://arxiv.org/abs/2612.13002v1)
-
-**arXiv — Robotics** · 08 Dec · relevance 12.4
-
-Post-training with real-world experience is critical for reliable deployment of robot foundation models, but heterogeneous data from demonstrations, human corrections, and autonomous rollouts are difficult to convert into stable policy updates. We present PIVOT, an iterative real-world post-training system built on Trust-Region Flow Matching Optimization…
-
-### [The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse](https://arxiv.org/abs/2612.13531v1)
-
-**arXiv — AI, language and HCI** · 08 Dec · relevance 12.2
-
-Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we call the block…
-
-## Agents
-
-### [Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning](https://arxiv.org/abs/2612.13060v1)
-
-**arXiv — Robotics** · 08 Dec · relevance 13.6
-
-For autonomous robots to operate effectively in dynamic and social environments, they must possess an understanding of their physical capabilities and the objects they can interact with, to determine which action possibilities they afford (affordances). While ontologies provide an interpretable foundation for knowledge representation in robotics, existing…
-
-### [Things I Learned - 06 Dec 2026](https://www.s-anand.net/blog/things-i-learned-06-dec-2026)
-
-**S Anand** · 06 Dec · relevance 12.7
-
-This week, I learned: What’s hard is valuable. But that keeps changing over time. Food: Finding it -> growing it -> distributing it -> refusing it. My advice: don’t waste food -> don’t waste appetite. Code: Writing it -> running it -> deploying it -> knowing what to code. My advice: plan carefully -> prototype rapidly. Books: Copying it -> publishing it ->…
-
 ## Machine Behaviour
+
+### [Observing Trust Through Cognitive Distortion Patterns in Human-AI Debate: A Discourse Analytics Dashboard](https://arxiv.org/abs/2612.15326v1)
+
+**arXiv — AI, language and HCI** · 09 Dec · relevance 14.5
+
+Understanding how trust evolves in human-AI interaction remains challenging, particularly in reasoning-intensive contexts. We propose a discourse observation dashboard that analyzes cognitive distortion patterns as observable signals related to user trust. Drawing from cognitive behavioral therapy (CBT), the system operationalizes 12 distortion categories…
 
 ### [Things I Learned - 15 Nov 2026](https://www.s-anand.net/blog/things-i-learned-15-nov-2026)
 
@@ -156,11 +136,33 @@ This week, I learned: I think Indigo serves Girnar Masala Chai, which I quite li
 
 ## Multilingual
 
-### [Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs](https://arxiv.org/abs/2612.13386v1)
+### [MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing](https://arxiv.org/abs/2612.15402v1)
 
-**arXiv — AI, language and HCI** · 08 Dec · relevance 12.1
+**arXiv — AI, language and HCI** · 09 Dec · relevance 15.4
 
-Test-time expert reduction (top-k reduction) is a popular way to cut inference cost in Mixture-of-Experts (MoE) language models, avoiding the expensive model retraining. Existing work, however, analyzes the effects of top-k reduction almost exclusively on English benchmarks. In this work, we provide the first systematic multilingual study of test-time…
+Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and differences in middle-layer representations. Common alignment…
+
+### [How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition](https://arxiv.org/abs/2612.15384v1)
+
+**arXiv — AI, language and HCI** · 09 Dec · relevance 14.8
+
+Partial spoof detection is harder than full-utterance detection because only a small part of the signal is manipulated. At the same time, the rest stays bonafide, so a detector needs to decide both whether an utterance is manipulated and where it happens. Existing systems do well on PartialSpoof, but newer datasets use more realistic attacks (LLM-guided…
+
+## Multimodal
+
+### [DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](https://arxiv.org/abs/2612.15199v1)
+
+**arXiv — Robotics** · 09 Dec · relevance 14.0
+
+Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups.…
+
+## Systems
+
+### [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026)
+
+**Berkeley AI Research** · 04 Dec · relevance 29.1
+
+The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full…
 
 ---
 
