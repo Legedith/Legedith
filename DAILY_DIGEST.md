@@ -1,66 +1,110 @@
 # Robot Psychology Radar
 
-Updated 14 December 2026, 18:00 UTC from 17 working sources.
+Updated 15 December 2026, 22:11 UTC from 17 working sources.
 
 24 high-relevance items across 6 sources. Auto-collected metadata; inclusion is not endorsement.
 
 ## Evaluation
 
-### [When Should a NOVA Classifier Abstain? Benchmarking Model Uncertainty Against Expert Disagreement](https://arxiv.org/abs/2612.18949v1)
+### [How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots)
 
-**arXiv — AI, language and HCI** · 11 Dec · relevance 15.9
+**IEEE Spectrum Robotics** · 15 Dec · relevance 17.2
 
-We examined whether the uncertainty of an automated NOVA classifier corresponds to disagreement among expert raters. Nutrient and ingredient models were developed in a family-stratified analytic sample of 120,058 Open Food Facts products, using product-family-grouped training, calibration and test partitions. Model uncertainty was then evaluated against…
+This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production…
 
 ### [Fantastic ML Discoveries and Where to Find Them](https://bair.berkeley.edu/blog/2026/12/05/fantasticml)
 
-**Berkeley AI Research** · 05 Dec · relevance 15.2
+**Berkeley AI Research** · 05 Dec · relevance 14.9
 
 Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI…
 
 ### [Delete the Paper, Beat the Authors: Introducing FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/03/fcs2)
 
-**Berkeley AI Research** · 03 Dec · relevance 15.0
+**Berkeley AI Research** · 03 Dec · relevance 14.7
 
 FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better…
 
-### [The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs](https://arxiv.org/abs/2612.18774v1)
+### [Development of a Low-Cost 3D-Printed Four-Degree-of-Freedom Delta Robot as a Multidisciplinary Engineering Education Platform](https://arxiv.org/abs/2612.22352v1)
 
-**arXiv — AI, language and HCI** · 11 Dec · relevance 14.4
+**arXiv — Robotics** · 14 Dec · relevance 13.6
 
-Multilingual LLMs impose structurally unequal computational burdens across languages: speakers of Arabic, Indic, CJK, and other non-Latin-script languages can need more tokens for the same task, receive shorter effective context windows, and experience lower output quality than English speakers using the same models and APIs. We formalize this disparity as…
+This paper presents the design, fabrication, control, and experimental evaluation of a low-cost four-degree-of-freedom (4-DOF) 3D-printed delta robot, with particular emphasis on its potential as a multidisciplinary engineering teaching platform. The robot combines additively manufactured mechanical components, stepper motors with encoder feedback, a…
 
-### [Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models](https://arxiv.org/abs/2612.18958v1)
+### [BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026)
 
-**arXiv — AI, language and HCI** · 11 Dec · relevance 13.8
+**Berkeley AI Research** · 14 Dec · relevance 13.5
 
-Background. Trained risk models often differ in error rates between groups; most remedies need retraining or the group attribute at prediction time. Pruning hidden units post hoc is an alternative, but it is rarely tested whether gains come from targeting the right units or from searching the audit set. Methods. Hidden units of a multilayer perceptron were…
+The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for…
 
-### [Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy](https://arxiv.org/abs/2612.18742v1)
+### [DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving](https://arxiv.org/abs/2612.22714v1)
 
-**arXiv — AI, language and HCI** · 11 Dec · relevance 13.4
+**arXiv — AI, language and HCI** · 14 Dec · relevance 13.3
 
-Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements. However, it remains unclear…
+Long-context LLM serving is increasingly constrained by the memory capacity and bandwidth required to store and stream the KV cache. Existing low-bit KV-cache methods often apply rotations to keys or allocate precision heuristically for each key dimension, although key errors affect attention scores through the distribution of incoming queries and RoPE…
 
-### [No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines](https://arxiv.org/abs/2612.18892v1)
+### [The Metacognitive Anatomy of Multi-Turn Failures in LLMs](https://arxiv.org/abs/2612.22939v1)
 
-**arXiv — AI, language and HCI** · 11 Dec · relevance 13.1
+**arXiv — AI, language and HCI** · 14 Dec · relevance 13.3
 
-A chest CT report documents the examination and guides patient care, so it must state accurately which abnormalities are present, where they lie, and how large they are. Yet 3D CT report generation benchmarks mostly score findings alone and rarely include reference points showing how strong a model really is. We address both gaps by scoring location and…
+Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs…
 
-### [Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions](https://arxiv.org/abs/2612.18852v1)
+### [RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](https://arxiv.org/abs/2612.22670v1)
 
-**arXiv — AI, language and HCI** · 11 Dec · relevance 12.8
+**arXiv — AI, language and HCI** · 14 Dec · relevance 13.2
 
-Language models are increasingly considered for internal healthcare work such as documentation, care coordination, utilization review and medication reconciliation, where a request that begins as routine can be gradually reframed, escalated or expanded beyond what the task requires. Existing multi-turn safety benchmarks are general-purpose, and healthcare…
+Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, flawed environments distort evaluation…
 
-### [Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards](https://arxiv.org/abs/2612.18391v1)
+### [Multi-Agent Differentiable Simulators](https://arxiv.org/abs/2612.22657v1)
 
-**arXiv — Robotics** · 11 Dec · relevance 11.5
+**arXiv — AI, language and HCI** · 14 Dec · relevance 13.2
 
-Robotic placement requires not only reaching a feasible pose but also limiting the initial contact impact and suppressing post-release rebound and rocking. These transient contact dynamics are difficult to assess reliably from vision alone. To this end, we propose Sound2Place, a framework that uses contact audio as a shared reward interface for learning…
+Differentiable simulators let gradient methods fit dynamical systems to data, yet multi-agent systems have largely stayed outside this development. We define the multi-agent differentiable simulator (MADS) by six characteristics, namely differentiability through discrete decisions, multiple agent types, typed relations, agent-aggregate feedback, a ranked…
+
+### [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634v1)
+
+**arXiv — AI, language and HCI** · 14 Dec · relevance 11.9
+
+Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We…
+
+## Systems
+
+### [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026)
+
+**Berkeley AI Research** · 04 Dec · relevance 27.8
+
+The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full…
+
+### [Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo)
+
+**Berkeley AI Research** · 13 Dec · relevance 17.7
+
+/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover;…
+
+### [Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling)
+
+**Berkeley AI Research** · 14 Dec · relevance 15.8
+
+Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total…
+
+### [Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents](https://arxiv.org/abs/2612.22791v1)
+
+**arXiv — Robotics** · 14 Dec · relevance 14.0
+
+Robot-Use Agents (RUAs) control physical manipulators by coupling vision-language models with 3D perception APIs and executable code. Existing RUAs, however, treat RGB-D back-projections and execution feedback as exact point estimates. Under realistic depth calibration drift, sensor noise, or mask dropouts, even online-RL-trained models suffer steep drops…
+
+### [DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching](https://arxiv.org/abs/2612.22298v1)
+
+**arXiv — Robotics** · 14 Dec · relevance 13.9
+
+While motion tracking has advanced humanoid whole-body control, versatile control further requires generative capabilities to produce behaviors from sparse or even absent specifications. Existing methods build these capabilities through fragmented, multi-stage designs, such as hierarchical planner-tracker pipelines or expert-student distillation, which…
 
 ## Robotics
+
+### [Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun](https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo)
+
+**IEEE Spectrum Robotics** · 11 Dec · relevance 16.1
+
+Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! We took Kangaroo again…
 
 ### [Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces](https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor)
 
@@ -68,41 +112,23 @@ Robotic placement requires not only reaching a feasible pose but also limiting t
 
 Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Drones navigating cluttered spaces…
 
-### [EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550v1)
+### [Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation](https://arxiv.org/abs/2612.22290v1)
 
-**arXiv — Robotics** · 11 Dec · relevance 12.2
+**arXiv — Robotics** · 14 Dec · relevance 13.6
 
-Physical AI requires learning both how the physical world evolves and how embodied agents can act within it. Scaling these capabilities calls for diverse, physically grounded experience and computational models that support prediction, interaction, and decision-making. We present EmbodiChain, a unified platform that connects Generative Simulation with…
+Vision-language-action (VLA) models have shown great promise for embodied AI, yet repeatedly processing hundreds of visual tokens during robot execution incurs substantial computational overhead. Existing pruning methods reduce this cost by retaining task-relevant visual tokens and discarding irrelevant ones. However, the retention priority of…
 
-### [$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration](https://arxiv.org/abs/2612.18396v1)
+### [More Tasks, Less Signal: Generalizing Interaction Feedback for Success Tracking in Adaptive Curricula](https://arxiv.org/abs/2612.22333v1)
 
-**arXiv — Robotics** · 11 Dec · relevance 11.9
+**arXiv — Robotics** · 14 Dec · relevance 12.5
 
-Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such as UMI transfer across robots only when the capture…
-
-### [DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids](https://arxiv.org/abs/2612.18819v1)
-
-**arXiv — Robotics** · 11 Dec · relevance 11.7
-
-Humanoid motion retargeting often tracks independently mapped body landmarks. This representation is poorly suited to motions where meaning depends on spatial relationships between body parts rather than on individual landmark positions. For instance, in sign language, placing a hand at the chin rather than the chest changes the lexical meaning. We present…
-
-### [Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot)
-
-**IEEE Spectrum Robotics** · 04 Dec · relevance 11.0
-
-Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a…
-
-### [The Ups and Downs of Robot Sounds](https://spectrum.ieee.org/robot-sounds)
-
-**IEEE Spectrum Robotics** · 05 Dec · relevance 10.9
-
-Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and…
+Success-guided curricula, which concentrate training on tasks near a target success rate, are a simple and effective way to scale robot reinforcement learning to large task pools. We find that per-task tracking can break down as the pool grows: as a nut-threading pool grows from 32K to 4M configurations under a fixed budget, a per-task success-guided…
 
 ## Safety
 
 ### [Things I Learned - 13 Dec 2026](https://www.s-anand.net/blog/things-i-learned-13-dec-2026)
 
-**S Anand** · 13 Dec · relevance 13.3
+**S Anand** · 13 Dec · relevance 13.0
 
 This week, I learned: Comment from a Singapore-Indian ex-consultant banker: “Banks make implementing blockchain hard. Large incumbents have an advantage in international payments and won’t cooperate. So, replacing something like SWIFT is much harder than, say, a domestic payments system like UPI or PayNow, which are enforceable.” However, SWIFT blockchain…
 
@@ -112,55 +138,25 @@ This week, I learned: Comment from a Singapore-Indian ex-consultant banker: “B
 
 External sandboxes for coding agents I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine. I worked on this project with Prime Radiant , the AI research lab behind…
 
-### [28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?](https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security)
+### [Benchmarking hosted and local System One models on regulated and sensitive text](https://arxiv.org/abs/2612.22646v1)
 
-**IEEE Spectrum Robotics** · 16 Nov · relevance 10.7
+**arXiv — AI, language and HCI** · 14 Dec · relevance 12.2
 
-This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA, and Meta, among others. Based on initial validation, all 28 findings are…
+System One models (SOMs) answer a question about a piece of text with a typed answer, such as yes or no, a class label and/or a probability, in a single call. Jev, a hosted SOM by TypeSafe, was released on 15 September 2026. Subsequently, open SOMs followed within weeks, as viable options for text from regulated domains, where data often may not leave the…
 
 ## Agents
 
-### [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.19032v1)
+### [LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution](https://arxiv.org/abs/2612.22771v1)
 
-**arXiv — Robotics** · 11 Dec · relevance 11.7
+**arXiv — Robotics** · 14 Dec · relevance 14.9
 
-Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in…
+As robots are deployed at scale in real-world services, they must track evolving requirements from multiple users across interleaved topics and execute long-horizon tasks from environmental feedback. However, speaker switching and interruptions often cause requirements to be misattributed and unfinished topics to be lost, while long-horizon execution…
 
 ### [Things I Learned - 06 Dec 2026](https://www.s-anand.net/blog/things-i-learned-06-dec-2026)
 
-**S Anand** · 06 Dec · relevance 11.4
+**S Anand** · 06 Dec · relevance 11.1
 
 This week, I learned: What’s hard is valuable. But that keeps changing over time. Food: Finding it -> growing it -> distributing it -> refusing it. My advice: don’t waste food -> don’t waste appetite. Code: Writing it -> running it -> deploying it -> knowing what to code. My advice: plan carefully -> prototype rapidly. Books: Copying it -> publishing it ->…
-
-## Systems
-
-### [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026)
-
-**Berkeley AI Research** · 04 Dec · relevance 28.1
-
-The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full…
-
-### [Kin-$Π$: Physics-Normalized Policies for Zero-Shot Humanoid Control](https://arxiv.org/abs/2612.18220v1)
-
-**arXiv — Robotics** · 11 Dec · relevance 12.2
-
-Zero-shot motion tracking across unseen humanoids typically relies on randomly generating thousands of synthetic robots on multi-GPU clusters. Much of this gap comes from ar- bitrary robot-file choices: physical units, floating-base placement, and joint-axis signs. Removing these choices by construction lets one 3.25M-parameter Transformer trained on 40…
-
-## Machine Behaviour
-
-### [Things I Learned - 15 Nov 2026](https://www.s-anand.net/blog/things-i-learned-15-nov-2026)
-
-**S Anand** · 15 Nov · relevance 12.1
-
-This week, I learned: I think Indigo serves Girnar Masala Chai, which I quite liked! ChatGPT LLMs found an archeological site ! Unfortunately, it had already been discovered in 2025, so it wasn’t a totally new one, but close. Link lets agents control your wallet . npx @stripe/link-cli@latest . Not available in Singapore yet #ForNow. I expect banks,…
-
-## Multimodal
-
-### [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast)
-
-**Simon Willison — LLMs** · 13 Dec · relevance 10.5
-
-It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result…
 
 ---
 
