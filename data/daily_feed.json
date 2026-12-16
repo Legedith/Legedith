@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:11:36.211048Z",
+  "generated_at": "2026-12-16T13:45:26.936882Z",
   "working_sources": [
     "Simon Willison — LLMs",
     "Simon Willison — AI agents",
@@ -31,7 +31,7 @@
       "published": "2026-12-04T09:00:00Z",
       "summary": "The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full…",
       "category": "systems",
-      "score": 27.82
+      "score": 27.66
     },
     {
       "id": "1a7ce56f45221386",
@@ -42,7 +42,7 @@
       "published": "2026-12-13T09:00:00Z",
       "summary": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover;…",
       "category": "systems",
-      "score": 17.74
+      "score": 17.58
     },
     {
       "id": "8ba9e3582c13b819",
@@ -53,18 +53,7 @@
       "published": "2026-12-15T09:00:02Z",
       "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production…",
       "category": "evaluation",
-      "score": 17.2
-    },
-    {
-      "id": "2604e96f15ad0cdc",
-      "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
-      "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
-      "source": "IEEE Spectrum Robotics",
-      "source_group": "robotics journalism",
-      "published": "2026-12-11T17:30:02Z",
-      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! We took Kangaroo again…",
-      "category": "robotics",
-      "score": 16.12
+      "score": 17.03
     },
     {
       "id": "59c71dfeced9f249",
@@ -78,6 +67,17 @@
       "score": 16.06
     },
     {
+      "id": "2604e96f15ad0cdc",
+      "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+      "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+      "source": "IEEE Spectrum Robotics",
+      "source_group": "robotics journalism",
+      "published": "2026-12-11T17:30:02Z",
+      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! We took Kangaroo again…",
+      "category": "robotics",
+      "score": 15.96
+    },
+    {
       "id": "39df299fe79737b8",
       "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
       "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling",
@@ -86,7 +86,7 @@
       "published": "2026-12-14T08:00:00Z",
       "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total…",
       "category": "systems",
-      "score": 15.76
+      "score": 15.6
     },
     {
       "id": "d2d724b1555b69f3",
@@ -97,18 +97,18 @@
       "published": "2026-12-05T09:00:00Z",
       "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI…",
       "category": "evaluation",
-      "score": 14.91
+      "score": 14.74
     },
     {
-      "id": "f7271697bb15a732",
-      "title": "LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution",
-      "url": "https://arxiv.org/abs/2612.22771v1",
-      "source": "arXiv — Robotics",
+      "id": "521b0d9cd89fd8a7",
+      "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
+      "url": "https://arxiv.org/abs/2612.25066v1",
+      "source": "arXiv — AI, language and HCI",
       "source_group": "preprints",
-      "published": "2026-12-14T17:42:23Z",
-      "summary": "As robots are deployed at scale in real-world services, they must track evolving requirements from multiple users across interleaved topics and execute long-horizon tasks from environmental feedback. However, speaker switching and interruptions often cause requirements to be misattributed and unfinished topics to be lost, while long-horizon execution…",
-      "category": "agents",
-      "score": 14.87
+      "published": "2026-12-15T18:35:31Z",
+      "summary": "Third-party AI assurance has been the subject of many recent proposals and initiatives as AI system behavior has come under increasing public and legal scrutiny. Many evaluations that are the subject of assurance rely on an LLM-as-a-judge because the volume and complexity of AI outputs make full human review infeasible. LLM judges can misclassify outputs,…",
+      "category": "evaluation",
+      "score": 14.67
     },
     {
       "id": "a7614362c95d0d79",
@@ -119,51 +119,51 @@
       "published": "2026-12-03T09:00:00Z",
       "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better…",
       "category": "evaluation",
-      "score": 14.74
+      "score": 14.58
     },
     {
-      "id": "4dd78069b5531cc4",
-      "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
-      "url": "https://arxiv.org/abs/2612.22791v1",
+      "id": "7486162a9b5f369d",
+      "title": "RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures",
+      "url": "https://arxiv.org/abs/2612.24575v1",
       "source": "arXiv — Robotics",
       "source_group": "preprints",
-      "published": "2026-12-14T17:51:16Z",
-      "summary": "Robot-Use Agents (RUAs) control physical manipulators by coupling vision-language models with 3D perception APIs and executable code. Existing RUAs, however, treat RGB-D back-projections and execution feedback as exact point estimates. Under realistic depth calibration drift, sensor noise, or mask dropouts, even online-RL-trained models suffer steep drops…",
-      "category": "systems",
-      "score": 14.04
+      "published": "2026-12-15T14:39:00Z",
+      "summary": "Tactile sensing is essential for precise robotic manipulation, and vision-tactile models have recently made substantial progress on contact-rich tasks. However, tactile sensors operate at the physical contact interface and are prone to wear, contamination, signal delays, and channel misassignment, which often produce no obviously abnormal signals. Existing…",
+      "category": "evaluation",
+      "score": 14.2
     },
     {
-      "id": "e27179a4e8eab5cf",
-      "title": "DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching",
-      "url": "https://arxiv.org/abs/2612.22298v1",
+      "id": "25719d132010c3b8",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "url": "https://arxiv.org/abs/2612.24999v1",
       "source": "arXiv — Robotics",
       "source_group": "preprints",
-      "published": "2026-12-14T14:02:02Z",
-      "summary": "While motion tracking has advanced humanoid whole-body control, versatile control further requires generative capabilities to produce behaviors from sparse or even absent specifications. Existing methods build these capabilities through fragmented, multi-stage designs, such as hierarchical planner-tracker pipelines or expert-student distillation, which…",
-      "category": "systems",
-      "score": 13.94
+      "published": "2026-12-15T18:01:01Z",
+      "summary": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning…",
+      "category": "robotics",
+      "score": 13.96
     },
     {
-      "id": "8943fdebc94cce79",
-      "title": "Development of a Low-Cost 3D-Printed Four-Degree-of-Freedom Delta Robot as a Multidisciplinary Engineering Education Platform",
-      "url": "https://arxiv.org/abs/2612.22352v1",
+      "id": "86bb000eab9ed572",
+      "title": "Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition",
+      "url": "https://arxiv.org/abs/2612.24290v1",
       "source": "arXiv — Robotics",
       "source_group": "preprints",
-      "published": "2026-12-14T14:33:54Z",
-      "summary": "This paper presents the design, fabrication, control, and experimental evaluation of a low-cost four-degree-of-freedom (4-DOF) 3D-printed delta robot, with particular emphasis on its potential as a multidisciplinary engineering teaching platform. The robot combines additively manufactured mechanical components, stepper motors with encoder feedback, a…",
+      "published": "2026-12-15T11:41:42Z",
+      "summary": "Industrial anomaly detection is an important component of industrial automation because it can identify defects after learning only from defect-free products. Most existing methods are nevertheless designed for fixed viewpoints or isolated object scans, which do not reflect how a robot observes products from reachable viewpoints in a cluttered factory…",
       "category": "evaluation",
       "score": 13.56
     },
     {
-      "id": "33de4ef4f4a086a1",
-      "title": "Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation",
-      "url": "https://arxiv.org/abs/2612.22290v1",
+      "id": "0f7227f64e7f137d",
+      "title": "27 Years of Robofest: Design Principles and an AI-Era Framework for Pre-College Autonomous Robotics Competitions",
+      "url": "https://arxiv.org/abs/2612.24621v1",
       "source": "arXiv — Robotics",
       "source_group": "preprints",
-      "published": "2026-12-14T13:56:38Z",
-      "summary": "Vision-language-action (VLA) models have shown great promise for embodied AI, yet repeatedly processing hundreds of visual tokens during robot execution incurs substantial computational overhead. Existing pruning methods reduce this cost by retaining task-relevant visual tokens and discarding irrelevant ones. However, the retention priority of…",
+      "published": "2026-12-15T15:00:48Z",
+      "summary": "Autonomous robotics competitions provide a setting in which pre-college students integrate programming, sensing, control, mechanical design, and real-time problem solving. This paper examines 27 years (1999-2026) of program-level participation and assessment data from Robofest, an international pre-college robotics competition built around full robot…",
       "category": "robotics",
-      "score": 13.55
+      "score": 13.43
     },
     {
       "id": "9b80275cf74f0361",
@@ -174,51 +174,18 @@
       "published": "2026-12-14T09:00:00Z",
       "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for…",
       "category": "evaluation",
-      "score": 13.49
+      "score": 13.33
     },
     {
-      "id": "dc7f0c91ac7304d5",
-      "title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
-      "url": "https://arxiv.org/abs/2612.22714v1",
+      "id": "9124a77cc391faf7",
+      "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+      "url": "https://arxiv.org/abs/2612.25038v1",
       "source": "arXiv — AI, language and HCI",
       "source_group": "preprints",
-      "published": "2026-12-14T17:14:39Z",
-      "summary": "Long-context LLM serving is increasingly constrained by the memory capacity and bandwidth required to store and stream the KV cache. Existing low-bit KV-cache methods often apply rotations to keys or allocate precision heuristically for each key dimension, although key errors affect attention scores through the distribution of incoming queries and RoPE…",
-      "category": "evaluation",
-      "score": 13.34
-    },
-    {
-      "id": "d452f525d8fc8f67",
-      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
-      "url": "https://arxiv.org/abs/2612.22939v1",
-      "source": "arXiv — AI, language and HCI",
-      "source_group": "preprints",
-      "published": "2026-12-14T18:57:58Z",
-      "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs…",
-      "category": "evaluation",
-      "score": 13.31
-    },
-    {
-      "id": "887f20dbc2f384be",
-      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.22670v1",
-      "source": "arXiv — AI, language and HCI",
-      "source_group": "preprints",
-      "published": "2026-12-14T16:49:03Z",
-      "summary": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, flawed environments distort evaluation…",
-      "category": "evaluation",
-      "score": 13.23
-    },
-    {
-      "id": "3384376cc3bfbc96",
-      "title": "Multi-Agent Differentiable Simulators",
-      "url": "https://arxiv.org/abs/2612.22657v1",
-      "source": "arXiv — AI, language and HCI",
-      "source_group": "preprints",
-      "published": "2026-12-14T16:43:38Z",
-      "summary": "Differentiable simulators let gradient methods fit dynamical systems to data, yet multi-agent systems have largely stayed outside this development. We define the multi-agent differentiable simulator (MADS) by six characteristics, namely differentiability through discrete decisions, multiple agent types, typed relations, agent-aggregate feedback, a ranked…",
-      "category": "evaluation",
-      "score": 13.23
+      "published": "2026-12-15T18:20:46Z",
+      "summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning,…",
+      "category": "agents",
+      "score": 13.28
     },
     {
       "id": "4f617f503592dbfc",
@@ -229,7 +196,18 @@
       "published": "2026-12-13T00:00:00Z",
       "summary": "This week, I learned: Comment from a Singapore-Indian ex-consultant banker: “Banks make implementing blockchain hard. Large incumbents have an advantage in international payments and won’t cooperate. So, replacing something like SWIFT is much harder than, say, a domestic payments system like UPI or PayNow, which are enforceable.” However, SWIFT blockchain…",
       "category": "safety",
-      "score": 12.99
+      "score": 12.83
+    },
+    {
+      "id": "3097804a8e5df5f8",
+      "title": "FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications",
+      "url": "https://arxiv.org/abs/2612.24759v1",
+      "source": "arXiv — Robotics",
+      "source_group": "preprints",
+      "published": "2026-12-15T16:05:26Z",
+      "summary": "Wheel odometry has long been described as inaccurate and unreliable. In this field report, we factually analyze the performance of one of the simplest wheel-based state estimation approaches for autonomous driving: Odometer-Gyroscope (OG) odometry. It integrates the forward displacement measured by a single encoder on a fixed-orientation wheel and the…",
+      "category": "multilingual",
+      "score": 12.55
     },
     {
       "id": "e45fd791e1fe03c2",
@@ -243,37 +221,59 @@
       "score": 12.52
     },
     {
-      "id": "d6f4f4b634b43868",
-      "title": "More Tasks, Less Signal: Generalizing Interaction Feedback for Success Tracking in Adaptive Curricula",
-      "url": "https://arxiv.org/abs/2612.22333v1",
+      "id": "741516cdbd836fc9",
+      "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
+      "url": "https://arxiv.org/abs/2612.24933v1",
       "source": "arXiv — Robotics",
       "source_group": "preprints",
-      "published": "2026-12-14T14:24:03Z",
-      "summary": "Success-guided curricula, which concentrate training on tasks near a target success rate, are a simple and effective way to scale robot reinforcement learning to large task pools. We find that per-task tracking can break down as the pool grows: as a nut-threading pool grows from 32K to 4M configurations under a fixed budget, a per-task success-guided…",
+      "published": "2026-12-15T17:26:43Z",
+      "summary": "Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and action prediction. By jointly modeling task semantics, visual dynamics, and shared task-space actions, HWM-0 learns from over…",
       "category": "robotics",
-      "score": 12.5
+      "score": 12.51
     },
     {
-      "id": "8cb82c02b8cc7e9d",
-      "title": "Benchmarking hosted and local System One models on regulated and sensitive text",
-      "url": "https://arxiv.org/abs/2612.22646v1",
+      "id": "2739a0101316adc0",
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "url": "https://arxiv.org/abs/2612.25016v1",
       "source": "arXiv — AI, language and HCI",
       "source_group": "preprints",
-      "published": "2026-12-14T16:38:14Z",
-      "summary": "System One models (SOMs) answer a question about a piece of text with a typed answer, such as yes or no, a class label and/or a probability, in a single call. Jev, a hosted SOM by TypeSafe, was released on 15 September 2026. Subsequently, open SOMs followed within weeks, as viable options for text from regulated domains, where data often may not leave the…",
-      "category": "safety",
-      "score": 12.17
+      "published": "2026-12-15T18:10:24Z",
+      "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while…",
+      "category": "systems",
+      "score": 12.44
     },
     {
-      "id": "4bdc65cf75960a4b",
-      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-      "url": "https://arxiv.org/abs/2612.22634v1",
+      "id": "b3755fa617924df2",
+      "title": "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study",
+      "url": "https://arxiv.org/abs/2612.25037v1",
       "source": "arXiv — AI, language and HCI",
       "source_group": "preprints",
-      "published": "2026-12-14T16:34:10Z",
-      "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We…",
+      "published": "2026-12-15T18:19:22Z",
+      "summary": "Extended use of AI chatbots is increasingly implicated in a phenomenon sometimes referred to as \"AI psychosis\" or \"AI-associated delusions\": the development of delusion-like belief states in the context of long-term interactions with AI chatbots. We investigate potential affective mechanisms behind these belief states, using frameworks from social…",
+      "category": "machine behaviour",
+      "score": 12.28
+    },
+    {
+      "id": "e852547887888a9b",
+      "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+      "url": "https://arxiv.org/abs/2612.25039v1",
+      "source": "arXiv — AI, language and HCI",
+      "source_group": "preprints",
+      "published": "2026-12-15T18:20:59Z",
+      "summary": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host's transcript. We give both for LCM-X, our Lossless…",
       "category": "evaluation",
-      "score": 11.95
+      "score": 12.11
+    },
+    {
+      "id": "9e86d670f3983228",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "url": "https://arxiv.org/abs/2612.24800v1",
+      "source": "arXiv — AI, language and HCI",
+      "source_group": "preprints",
+      "published": "2026-12-15T16:22:24Z",
+      "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present \\projectname{} 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization…",
+      "category": "systems",
+      "score": 11.31
     },
     {
       "id": "b0adf34a5bbb9dd5",
@@ -284,18 +284,7 @@
       "published": "2026-12-06T00:00:00Z",
       "summary": "This week, I learned: What’s hard is valuable. But that keeps changing over time. Food: Finding it -> growing it -> distributing it -> refusing it. My advice: don’t waste food -> don’t waste appetite. Code: Writing it -> running it -> deploying it -> knowing what to code. My advice: plan carefully -> prototype rapidly. Books: Copying it -> publishing it ->…",
       "category": "agents",
-      "score": 11.13
-    },
-    {
-      "id": "39d06ac9951051ce",
-      "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
-      "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
-      "source": "IEEE Spectrum Robotics",
-      "source_group": "robotics journalism",
-      "published": "2026-11-16T10:00:01Z",
-      "summary": "This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA, and Meta, among others. Based on initial validation, all 28 findings are…",
-      "category": "safety",
-      "score": 10.72
+      "score": 10.97
     },
     {
       "id": "29bce2e0144eb806",
@@ -306,7 +295,7 @@
       "published": "2026-12-04T17:00:01Z",
       "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a…",
       "category": "robotics",
-      "score": 10.7
+      "score": 10.53
     },
     {
       "id": "bb5474a2fc6e08f6",
@@ -317,18 +306,7 @@
       "published": "2026-12-05T14:00:01Z",
       "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and…",
       "category": "robotics",
-      "score": 10.58
-    },
-    {
-      "id": "36f69b9bba569b80",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "source": "Simon Willison — LLMs",
-      "source_group": "independent",
-      "published": "2026-12-13T22:16:51Z",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result…",
-      "category": "multimodal",
-      "score": 10.19
+      "score": 10.42
     },
     {
       "id": "321b75ffa184ac5a",
@@ -340,6 +318,17 @@
       "summary": "This week, I learned: When a teenager’s face is blank in the face of wonder, it’s not that they’re not surprised or amazed. It’s usually social / emotional armor (common for that age), plus higher thresholds thanks to high-stumulus media. Payment systems like UPI (in India), PayNow (in Singapore), etc. are useful ways of finding the names of people who…",
       "category": "evaluation",
       "score": 10.17
+    },
+    {
+      "id": "36f69b9bba569b80",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "source": "Simon Willison — LLMs",
+      "source_group": "independent",
+      "published": "2026-12-13T22:16:51Z",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result…",
+      "category": "multimodal",
+      "score": 10.03
     },
     {
       "id": "475b51aebba4b9b7",
@@ -361,7 +350,7 @@
       "published": "2026-12-15T12:02:51Z",
       "summary": "+ a constant acceleration in local model adoption across 2026.",
       "category": "machine behaviour",
-      "score": 9.87
+      "score": 9.71
     },
     {
       "id": "e079ec726cf17149",
@@ -372,7 +361,18 @@
       "published": "2026-11-29T23:58:09Z",
       "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need…",
       "category": "safety",
-      "score": 9.71
+      "score": 9.69
+    },
+    {
+      "id": "d67bccbea50f4f84",
+      "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+      "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+      "source": "IEEE Spectrum Robotics",
+      "source_group": "robotics journalism",
+      "published": "2026-11-25T15:00:03Z",
+      "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a military base. At stake? US $2.5 million in prize money.…",
+      "category": "robotics",
+      "score": 9.5
     },
     {
       "id": "6a8fb3d375a1a502",
@@ -383,7 +383,7 @@
       "published": "2026-12-07T21:46:56Z",
       "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard .…",
       "category": "multimodal",
-      "score": 8.68
+      "score": 8.52
     },
     {
       "id": "297804c941d40c1c",
@@ -394,7 +394,7 @@
       "published": "2026-12-15T06:00:00Z",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "category": "agents",
-      "score": 8.6
+      "score": 8.44
     },
     {
       "id": "7ffe01c610ece69a",
@@ -405,7 +405,7 @@
       "published": "2026-12-11T22:30:41Z",
       "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra…",
       "category": "multimodal",
-      "score": 8.36
+      "score": 8.2
     },
     {
       "id": "a890a236270cc5e3",
@@ -419,6 +419,17 @@
       "score": 7.82
     },
     {
+      "id": "b9e09e746230010f",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "source_group": "frontier lab",
+      "published": "2026-12-16T00:00:00Z",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "category": "multilingual",
+      "score": 7.57
+    },
+    {
       "id": "470c3da240f30e89",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -427,7 +438,7 @@
       "published": "2026-12-15T18:00:53Z",
       "summary": "",
       "category": "machine behaviour",
-      "score": 7.7
+      "score": 7.54
     },
     {
       "id": "4f1ed4e7db7bfd1e",
@@ -438,7 +449,7 @@
       "published": "2026-12-12T04:30:34Z",
       "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
       "category": "multimodal",
-      "score": 7.62
+      "score": 7.46
     },
     {
       "id": "361e2de483d07cc4",
@@ -449,7 +460,7 @@
       "published": "2026-12-10T00:00:00Z",
       "summary": "",
       "category": "evaluation",
-      "score": 7.6
+      "score": 7.43
     },
     {
       "id": "b0322f4778df8572",
@@ -460,7 +471,7 @@
       "published": "2026-12-15T15:47:52Z",
       "summary": "",
       "category": "robotics",
-      "score": 7.51
+      "score": 7.35
     },
     {
       "id": "bfa939b7875dc952",
@@ -471,7 +482,7 @@
       "published": "2026-12-15T07:03:53Z",
       "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
       "category": "agents",
-      "score": 7.51
+      "score": 7.35
     },
     {
       "id": "b8d15c129b8995d5",
@@ -482,7 +493,7 @@
       "published": "2026-12-15T00:00:00Z",
       "summary": "",
       "category": "multimodal",
-      "score": 7.4
+      "score": 7.24
     },
     {
       "id": "1e8315f87ebad291",
@@ -493,7 +504,7 @@
       "published": "2026-12-15T00:00:00Z",
       "summary": "",
       "category": "multimodal",
-      "score": 7.35
+      "score": 7.18
     },
     {
       "id": "59e40aadf7917a6a",
@@ -504,7 +515,7 @@
       "published": "2026-12-14T17:01:03Z",
       "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI…",
       "category": "machine behaviour",
-      "score": 7.34
+      "score": 7.18
     },
     {
       "id": "4e15380ee7ce05b5",
@@ -515,7 +526,7 @@
       "published": "2026-12-15T18:00:00Z",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "category": "evaluation",
-      "score": 7.33
+      "score": 7.17
     },
     {
       "id": "cc41896e390f7538",
@@ -526,7 +537,7 @@
       "published": "2026-12-15T21:51:03Z",
       "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
       "category": "agents",
-      "score": 7.27
+      "score": 7.11
     },
     {
       "id": "07658956d3a44794",
@@ -537,7 +548,7 @@
       "published": "2026-12-14T18:00:00Z",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "category": "safety",
-      "score": 7.2
+      "score": 7.03
     },
     {
       "id": "39b148bd8d8c4167",
@@ -548,7 +559,18 @@
       "published": "2026-12-09T00:00:00Z",
       "summary": "",
       "category": "agents",
-      "score": 7.18
+      "score": 7.02
+    },
+    {
+      "id": "5e8eba5b15ac6044",
+      "title": "Three LLM inflection points in twelve months",
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
+      "source": "Simon Willison — LLMs",
+      "source_group": "independent",
+      "published": "2026-11-24T23:02:07Z",
+      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major inflection point theme and interrogate it more deeply.…",
+      "category": "robotics",
+      "score": 6.8
     },
     {
       "id": "d62249f4b763a7ac",
@@ -559,18 +581,7 @@
       "published": "2026-12-07T12:00:00Z",
       "summary": "I conducted a session on Mon, 07 Dec 2026 at TDS Course Ideation — Open Design Meeting, Sep 2026 - Remote. Speakers : Anand S Summary : In the ninth open TDS design meeting, students build their own tools: a participation tracker that saw 214 of 451 students (none of 1,373 forecasts hit the final 606), a TA bot on a phone that learned when to stay quiet,…",
       "category": "multimodal",
-      "score": 6.95
-    },
-    {
-      "id": "cf43bdf1328935a6",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "source_group": "frontier lab",
-      "published": "2026-12-14T00:00:00Z",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "category": "agents",
-      "score": 6.9
+      "score": 6.79
     },
     {
       "id": "be7dd943d5814661",
@@ -581,18 +592,7 @@
       "published": "2026-12-14T00:00:00Z",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "category": "robotics",
-      "score": 6.9
-    },
-    {
-      "id": "34fee8e29b83bd3d",
-      "title": "Quoting Claude Model 4",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
-      "source": "Simon Willison — LLMs",
-      "source_group": "independent",
-      "published": "2026-12-10T07:35:15Z",
-      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of this reasoning in Gaberil. My final answer will be a plain…",
-      "category": "safety",
-      "score": 6.9
+      "score": 6.73
     },
     {
       "id": "b79e12ae96f93647",
@@ -603,7 +603,7 @@
       "published": "2026-12-08T16:00:00Z",
       "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
       "category": "agents",
-      "score": 6.85
+      "score": 6.69
     },
     {
       "id": "b8e046f8f19eeeee",
@@ -614,7 +614,7 @@
       "published": "2026-12-06T05:37:01Z",
       "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
       "category": "systems",
-      "score": 6.74
+      "score": 6.58
     },
     {
       "id": "943b9bb16b67f25b",
@@ -625,7 +625,7 @@
       "published": "2026-12-07T22:44:03Z",
       "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
       "category": "robotics",
-      "score": 6.73
+      "score": 6.57
     },
     {
       "id": "a66c1182f9780ed0",
@@ -636,7 +636,7 @@
       "published": "2026-12-10T17:06:40Z",
       "summary": "",
       "category": "multimodal",
-      "score": 6.37
+      "score": 6.21
     },
     {
       "id": "f32437f6f03eec58",
@@ -647,7 +647,7 @@
       "published": "2026-12-15T18:01:30Z",
       "summary": "",
       "category": "general AI",
-      "score": 6.36
+      "score": 6.19
     },
     {
       "id": "c6f69cb6981c8bfd",
@@ -658,7 +658,7 @@
       "published": "2026-12-15T17:53:30Z",
       "summary": "",
       "category": "general AI",
-      "score": 6.36
+      "score": 6.19
     },
     {
       "id": "33f75fa8623c51b0",
@@ -669,7 +669,7 @@
       "published": "2026-12-15T09:55:26Z",
       "summary": "",
       "category": "general AI",
-      "score": 6.27
+      "score": 6.11
     },
     {
       "id": "eb18a02d6be740e2",
@@ -680,7 +680,7 @@
       "published": "2026-12-15T20:59:02Z",
       "summary": "Algorithms & Theory",
       "category": "general AI",
-      "score": 6.19
+      "score": 6.03
     },
     {
       "id": "5c412d86461d169d",
@@ -691,7 +691,7 @@
       "published": "2026-12-03T01:26:00Z",
       "summary": "Here’s what I shared for a request from Forbes about FinTech to watch: Q1. What major developments should fintech and banking leaders have on their radar while preparing their 2027 strategies? There are few things I’m keeping an eye on. First, the GENIUS Act starts January 18, 2027 - a clearer regulatory framework in the US for issuing payment stablecoins.…",
       "category": "machine behaviour",
-      "score": 6.06
+      "score": 5.9
     },
     {
       "id": "d8b919d25b6982d0",
@@ -702,7 +702,7 @@
       "published": "2026-12-08T14:20:38Z",
       "summary": "",
       "category": "safety",
-      "score": 5.96
+      "score": 5.79
     },
     {
       "id": "ff4daafcc383bc0f",
@@ -713,7 +713,7 @@
       "published": "2026-12-14T13:46:03Z",
       "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
       "category": "general AI",
-      "score": 5.86
+      "score": 5.7
     },
     {
       "id": "190a055a1c79ec24",
@@ -724,7 +724,7 @@
       "published": "2026-12-07T14:02:45Z",
       "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at a play kitchen. Subscribe now New benchmark […]",
       "category": "evaluation",
-      "score": 5.72
+      "score": 5.55
     },
     {
       "id": "d19a1cf9f7a4482b",
@@ -735,7 +735,7 @@
       "published": "2026-12-07T22:01:39Z",
       "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
       "category": "machine behaviour",
-      "score": 5.59
+      "score": 5.43
     },
     {
       "id": "5308b84da02e90c5",
@@ -746,7 +746,7 @@
       "published": "2026-11-30T14:15:28Z",
       "summary": "Some things I’ve spent a lot of time on in the last few months.",
       "category": "systems",
-      "score": 5.53
+      "score": 5.37
     },
     {
       "id": "7ca95df875c0ffa1",
@@ -757,7 +757,7 @@
       "published": "2026-12-11T14:59:34Z",
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "category": "general AI",
-      "score": 5.32
+      "score": 5.16
     },
     {
       "id": "d16abfb6f4b884a7",
@@ -768,7 +768,7 @@
       "published": "2026-11-30T13:31:36Z",
       "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really get going…Researchers with the National University of…",
       "category": "robotics",
-      "score": 5.18
+      "score": 5.02
     },
     {
       "id": "5333c8c95fdbd25e",
@@ -779,7 +779,7 @@
       "published": "2026-12-11T17:00:02Z",
       "summary": "Health & Bioscience",
       "category": "general AI",
-      "score": 5.15
+      "score": 4.98
     },
     {
       "id": "a0896579290995b9",
@@ -790,7 +790,7 @@
       "published": "2026-12-11T14:29:50Z",
       "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
       "category": "general AI",
-      "score": 5.12
+      "score": 4.96
     },
     {
       "id": "a180b58704452dd2",
@@ -801,7 +801,7 @@
       "published": "2026-12-11T02:00:19Z",
       "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This…",
       "category": "general AI",
-      "score": 4.99
+      "score": 4.83
     },
     {
       "id": "056234a9e40888ec",
@@ -812,7 +812,7 @@
       "published": "2026-12-04T16:05:00Z",
       "summary": "General Science",
       "category": "systems",
-      "score": 4.83
+      "score": 4.67
     },
     {
       "id": "c3b59dc5a5a6dfe3",
@@ -823,7 +823,7 @@
       "published": "2026-12-08T22:34:04Z",
       "summary": "Climate & Sustainability",
       "category": "general AI",
-      "score": 4.45
+      "score": 4.29
     },
     {
       "id": "8fa568a491333824",
